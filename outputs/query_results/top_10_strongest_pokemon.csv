@@ -1,0 +1,11 @@
+pokemon_name,pokemon_types,generation_name,total,hp,attack,defense,special_attack,special_defense,speed,is_legendary
+MewtwoMega Mewtwo Y,Psychic,Generation 1,780,106,150,70,194,120,140,t
+RayquazaMega Rayquaza,"Dragon, Flying",Generation 3,780,105,180,100,180,100,115,t
+MewtwoMega Mewtwo X,"Psychic, Fighting",Generation 1,780,106,190,100,154,100,130,t
+GroudonPrimal Groudon,"Ground, Fire",Generation 3,770,100,180,160,150,90,90,t
+KyogrePrimal Kyogre,Water,Generation 3,770,100,150,90,180,160,90,t
+Arceus,Normal,Generation 4,720,120,120,120,120,120,120,t
+LatiosMega Latios,"Dragon, Psychic",Generation 3,700,80,130,100,160,120,110,t
+MetagrossMega Metagross,"Steel, Psychic",Generation 3,700,80,145,150,105,110,110,f
+SalamenceMega Salamence,"Dragon, Flying",Generation 3,700,95,145,130,120,90,120,f
+TyranitarMega Tyranitar,"Rock, Dark",Generation 2,700,100,164,150,95,120,71,f
